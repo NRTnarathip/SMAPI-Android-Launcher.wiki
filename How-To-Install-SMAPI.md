@@ -3,7 +3,7 @@ you need install app SMAPI Launcher download here: [SMAPI Launcher Apk Latest](h
 1. open app SMAPI Launcher
 2. click button "Install SMAPI Zip"
 3. then select file "SMAPI-4.1.7.2.zip" 
-- you download here: https://github.com/NRTnarathip/SMAPI-Android-1.6/releases
+- download here: https://github.com/NRTnarathip/SMAPI-Android-1.6/releases
 4. wait for notify "Successfully Install SMAPI"
 5. Click "Start Game" enjoy.❤️
 
