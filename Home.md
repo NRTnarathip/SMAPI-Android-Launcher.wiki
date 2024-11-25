@@ -1,4 +1,4 @@
-# Welcome to the SMAPILoader wiki!
+### Welcome to the SMAPILoader wiki!
 
 ***
 
