@@ -1,6 +1,6 @@
 you need install app SMAPI Launcher V 1.0 beta
 link download:
-[SMAPI Launcher V 1.0 Beta APK](https://drive.google.com/file/d/19HOfBvaBQMVDXsnaJLD35QVx_JkR58Gf/view?usp=drivesdk)
+[SMAPI Launcher Apk Latest](https://github.com/NRTnarathip/SMAPILoader/releases)
 
 1. open app SMAPI Launcher
 2. click button "Install SMAPI Zip"
