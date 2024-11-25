@@ -1,6 +1,4 @@
-you need install app SMAPI Launcher V 1.0 beta
-link download:
-[SMAPI Launcher Apk Latest](https://github.com/NRTnarathip/SMAPILoader/releases)
+you need install app SMAPI Launcher download here: [SMAPI Launcher Apk Latest](https://github.com/NRTnarathip/SMAPILoader/releases)
 
 1. open app SMAPI Launcher
 2. click button "Install SMAPI Zip"
