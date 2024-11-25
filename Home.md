@@ -15,10 +15,9 @@
 ### How get Saves?
 - Android/data/abc.smapi.gameloader/files/Saves
 ## How to install SMAPI Zip with manual?
-- just extract smapi.zip copy ".dll files" and "folder smapi-internal" into this
-- Android/data/abc.smapi.gameloader/files/Stardew Assemblies/".dll"
-- Android/data/abc.smapi.gameloader/files/Stardew Assemblies/"smapi-internal" this folder
-
+- just extract smapi.zip copy all ".dll" files and folder "smapi-internal" into Android/data/abc.smapi.gameloader/files/Stardew Assemblies
+- ../files/Stardew Assemblies/".dll"
+- ../files/Stardew Assemblies/smapi-internal
 
 
 ***
