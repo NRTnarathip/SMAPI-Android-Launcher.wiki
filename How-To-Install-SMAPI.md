@@ -1,13 +1,9 @@
-Download SMAPI Launcher latest version in discord
-Discord: https://discord.com/invite/ETtycvcJjr
-
-![image](https://github.com/user-attachments/assets/65dd3bc9-2b18-4de9-85bc-6c2103b6f3c8)
-
-
+# How to install SMAPI Launcher & SMAPI.zip
+1. install SMAPI Launcher https://github.com/NRTnarathip/SMAPILoader/releases
+1. download SMAPI.4.x.x-(xxxx).zip from github https://github.com/NRTnarathip/SMAPI-Android-1.6/releases
 1. open app SMAPI Launcher
-1. download SMAPI Zip in disord at channel "#smapi-beta" in discord
-1. click button "Install SMAPI Zip" & pick file
-1. wait install notify "Successfully Install SMAPI"
+1. click button "Install SMAPI From Zip" and pick file "SMAPI.4.x.x-(xxxx).zip" in folder Download
+1. wait notify "Successfully Install SMAPI"
 1. Click "Start Game" enjoy.❤️
 
-![image](https://github.com/user-attachments/assets/80b3c3ba-0e13-4693-8775-6de350846500)
+![image](https://github.com/user-attachments/assets/07940caa-322b-489d-873c-46a35f492d50)
