@@ -6,4 +6,6 @@
 1. wait notify "Successfully Install SMAPI"
 1. Click "Start Game" enjoy.❤️
 
+### Discord: https://discord.com/invite/ETtycvcJjr
+
 ![image](https://github.com/user-attachments/assets/07940caa-322b-489d-873c-46a35f492d50)
