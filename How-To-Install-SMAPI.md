@@ -1,5 +1,5 @@
 # How to install SMAPI Launcher & SMAPI.zip
-1. install SMAPI Launcher https://github.com/NRTnarathip/SMAPILoader/releases
+1. install SMAPI Launcher https://github.com/NRTnarathip/SMAPI-Android-Launcher/releases
 1. download SMAPI.4.x.x-(xxxx).zip from github https://github.com/NRTnarathip/SMAPI-Android-1.6/releases
 1. open app SMAPI Launcher
 1. click button "Install SMAPI From Zip" and pick file "SMAPI.4.x.x-(xxxx).zip" in folder Download
